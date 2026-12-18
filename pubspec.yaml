@@ -1,4 +1,4 @@
-name: premier_league_table
+name: final_whistle_app
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -38,6 +38,10 @@ dependencies:
   premier_league_fantasy: ^0.0.33
   rename_app: ^1.6.2
   cached_network_image: ^3.0.0
+  flutter_svg: ^2.0.9
+  google_fonts: ^4.0.4
+  go_router: ^15.1.2
+  shared_preferences: ^2.5.3
 
 dev_dependencies:
   flutter_launcher_icons: ^0.14.2
@@ -45,11 +49,14 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
 
-flutter_icons:
+flutter_launcher_icons:
   android: "launcher_icon"
   ios: true
   image_path: "assets/images/applogo.png"
   min_sdk_android: 21
+  # Recommended for Android 8.0+ adaptive icons so Android doesn't crop edges:
+  adaptive_icon_background: "#002E2E"
+  adaptive_icon_foreground: "assets/images/applogo.png"
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
